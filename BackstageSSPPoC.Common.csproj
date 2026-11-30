@@ -3,6 +3,6 @@
     <TargetFramework>net8.0</TargetFramework>
     <PackageId>BackstageSSPPoC.Common</PackageId>
     <Version>1.0.0</Version>
-    <RepositoryUrl>https://github.com/BackstageSSPPoC/dotnet-common</RepositoryUrl>
+    <RepositoryUrl>https://github.com/BackstageSSPPoC/DSSP-DotNet-common</RepositoryUrl>
   </PropertyGroup>
 </Project>
